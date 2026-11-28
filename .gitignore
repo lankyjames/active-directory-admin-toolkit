@@ -1,0 +1,17 @@
+# Script output: logs, reports and tracking files can contain real directory data.
+*.log
+*-log.csv
+ADAttributeSync-*.csv
+ADHealth-*/
+*.tmp
+results*.csv
+tracking*.csv
+
+# Pester / editor artifacts
+testResults.xml
+coverage.xml
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

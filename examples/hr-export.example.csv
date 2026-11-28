@@ -1,0 +1,5 @@
+GivenName,Surname,FormattedName,JobTitle,Department,ManagerName
+Alex,Example,"Example, Alex",Senior Analyst,Finance,"Manager, Jordan"
+Samuel,Test,"Test, Sam",Service Desk Technician,IT Operations,"Manager, Jordan"
+Maria,Sample Demo,"Sample Demo, Maria",Accounts Payable Clerk,Finance,"Example, Alex"
+Jordan,Manager,"Manager, Jordan",Finance Director,Finance,
